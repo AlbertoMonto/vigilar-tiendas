@@ -1550,13 +1550,13 @@
    "https://factorycardstcg.com/products/preventa-one-piece-premium-card-collection-live-action-edition-vol-2-baroque-works": {
     "titulo": "ONE PIECE - PREVENTA Premium Card Collection Live Action Vol.2 Baroque Works",
     "disponible": true,
-    "precio": "29,95 €",
+    "precio": "24,95 €",
     "carrito": "https://factorycardstcg.com/cart/add?id=57154988081417&quantity=1"
    },
    "https://factorycardstcg.com/products/preventa-one-piece-premium-card-collection-live-action-edition-vol-2-straw-hat-crew": {
     "titulo": "ONE PIECE - PREVENTA Premium Card Collection Live Action Vol.2 Straw Hat Crew",
     "disponible": true,
-    "precio": "29,95 €",
+    "precio": "24,95 €",
     "carrito": "https://factorycardstcg.com/cart/add?id=57154986311945&quantity=1"
    },
    "https://factorycardstcg.com/products/preventa-one-piece-caja-24-sobres-op15-eb04": {
@@ -1621,7 +1621,7 @@
    },
    "https://factorycardstcg.com/products/illustration-box-vol-9-y-vol-10-one-piece-ib-09-ib-10": {
     "titulo": "ILLUSTRATION BOX VOL.9 y VOL.10 – ONE PIECE – IB 09 - IB 10",
-    "disponible": true,
+    "disponible": false,
     "precio": "29,95 €",
     "carrito": "https://factorycardstcg.com/cart/add?id=57597013033225&quantity=1"
    },
@@ -1801,7 +1801,7 @@
    },
    "https://totalcards.net/products/one-piece-prb-01-the-best-premium-booster-don-prb-vivi": {
     "titulo": "One Piece - PRB-01: The Best - Premium Booster - DON!! - PRB-VIVI",
-    "disponible": true,
+    "disponible": false,
     "precio": "4,13 €",
     "carrito": "https://totalcards.net/cart/add?id=58972272722301&quantity=1"
    },
@@ -2615,14 +2615,14 @@
     "titulo": "CAJA THE DOMINANCE OF GOD R … One Piece CCG - OP 18",
     "disponible": true,
     "precio": "199,79 €",
-    "carrito": "https://arte9.com/?add-to-cart=121135",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=121135",
     "corto": true
    },
    "https://arte9.com/producto/sobre-the-dominance-of-god-one-piece-card-game-op-18/": {
     "titulo": "SOBRE THE DOMINANCE OF GOD \b … One Piece CCG - OP 18",
     "disponible": true,
     "precio": "5,99 €",
-    "carrito": "https://arte9.com/?add-to-cart=124693",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=124693",
     "corto": true
    },
    "https://arte9.com/producto/preventa-illustration-box-vol-10-one-piece-ccg-ib-10/": {
@@ -2643,21 +2643,21 @@
     "titulo": "PREVENTA – SOBRE COME IN … One Piece CCG - OP 19",
     "disponible": true,
     "precio": "6,89 €",
-    "carrito": "https://arte9.com/?add-to-cart=127142",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=127142",
     "corto": true
    },
    "https://arte9.com/producto/preventa-caja-east-blue-one-piece-card-game-eb-06/": {
     "titulo": "PREVENTA – CAJA EAST BLU … One Piece CCG - EB 06",
     "disponible": true,
     "precio": "199,79 €",
-    "carrito": "https://arte9.com/?add-to-cart=127163",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=127163",
     "corto": true
    },
    "https://arte9.com/producto/preventa-sobre-east-blue-one-piece-card-game-eb-06/": {
     "titulo": "PREVENTA – SOBRE EAST BL … One Piece CCG - EB 06",
     "disponible": true,
     "precio": "6,89 €",
-    "carrito": "https://arte9.com/?add-to-cart=127165",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=127165",
     "corto": true
    },
    "https://arte9.com/producto/tin-pack-set-vol-3-6-one-piece-ccg-ts-03/": {
@@ -2671,35 +2671,35 @@
     "titulo": "LUFFY ORANGE TIN PACK – … One Piece CCG - TS 03",
     "disponible": true,
     "precio": "33,29 €",
-    "carrito": "https://arte9.com/?add-to-cart=127084",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=127084",
     "corto": true
    },
    "https://arte9.com/producto/luffy-red-tin-pack-one-piece-ccg-ts-03/": {
     "titulo": "LUFFY RED TIN PACK – ONE … One Piece CCG - TS 03",
     "disponible": true,
     "precio": "27,89 €",
-    "carrito": "https://arte9.com/?add-to-cart=127078",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=127078",
     "corto": true
    },
    "https://arte9.com/producto/boa-hancock-purple-tin-pack-one-piece-ccg-ts-03/": {
     "titulo": "BOA HANCOCK PURPLE TIN PACK – … One Piece CCG - TS 03",
     "disponible": true,
     "precio": "28,79 €",
-    "carrito": "https://arte9.com/?add-to-cart=127070",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=127070",
     "corto": true
    },
    "https://arte9.com/producto/boa-hancock-pink-tin-pack-one-piece-ccg-ts-03/": {
     "titulo": "BOA HANCOCK PINK TIN PACK R … One Piece CCG - TS 03",
     "disponible": true,
     "precio": "28,79 €",
-    "carrito": "https://arte9.com/?add-to-cart=127066",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=127066",
     "corto": true
    },
    "https://arte9.com/producto/shanks-2-tin-pack-one-piece-ccg-ts-03/": {
     "titulo": "SHANKS 2 TIN PACK – ONE … One Piece CCG - TS 03",
     "disponible": true,
     "precio": "24,29 €",
-    "carrito": "https://arte9.com/?add-to-cart=127065",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=127065",
     "corto": true
    },
    "https://arte9.com/producto/shanks-1-tin-pack-one-piece-ccg-ts-03/": {
@@ -3098,14 +3098,14 @@
     "titulo": "PREVENTA – LIVE ACTION E … One Piece CCG - Live Action Edition 02 A",
     "disponible": true,
     "precio": "24,29 €",
-    "carrito": "https://arte9.com/?add-to-cart=124690",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=124690",
     "corto": true
    },
    "https://arte9.com/producto/preventa-live-action-edition-vol-2-baroque-works-premium-card-collection-one-piece-ccg/": {
     "titulo": "LIVE ACTION EDITION VOL.2 R … One Piece CCG - Live Action Edition 02 B",
     "disponible": true,
     "precio": "24,29 €",
-    "carrito": "https://arte9.com/?add-to-cart=124691",
+    "carrito": "https://arte9.com/categoria-producto/juegos_de_cartas/one-piece/?add-to-cart=124691",
     "corto": true
    }
   },
@@ -3120,7 +3120,7 @@
   "zialtcg.com": {
    "https://www.zialtcg.com/producto/the-dominance-of-god-op18-boosters-box-one-piece-card-game/": {
     "titulo": "The Dominance of God OP18 Boosters Box – One Piece Card Game",
-    "disponible": true,
+    "disponible": false,
     "precio": "149,95 €",
     "carrito": "https://www.zialtcg.com/producto/the-dominance-of-god-op18-boosters-box-one-piece-card-game/?add-to-cart=11469"
    },
@@ -4004,7 +4004,7 @@
     "titulo": "One Piece – OP-18 The Dominance of God – Booster Box",
     "disponible": true,
     "precio": "160,00 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-op-18-the-dominance-of-god-booster-box/?add-to-cart=54978"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=54978"
    },
    "https://www.homelands.es/producto/one-piece-set-sail-deck-set/": {
     "titulo": "One Piece – Set Sail Deck Set",
@@ -4016,13 +4016,13 @@
     "titulo": "One Piece – EB-05 Heroines Edition Vol.2 – Booster Box",
     "disponible": true,
     "precio": "170,00 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-eb-05-heroines-edition-vol-2-booster-box/?add-to-cart=54266"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=54266"
    },
    "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-hancock-v2/": {
     "titulo": "One Piece – TS-03 Mini Case Set – Hancock V2",
     "disponible": true,
     "precio": "35,00 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-hancock-v2/?add-to-cart=54173"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=54173"
    },
    "https://www.homelands.es/producto/pago-final-reserva-one-piece-heroines-vol-2-eb05-booster-box/": {
     "titulo": "[PAGO FINAL RESERVA] One Piece – Heroines Vol. 2 – EB05 Booster Box",
@@ -4034,7 +4034,7 @@
     "titulo": "One Piece – OP-17 – The World’s Strongest Warriors – Booster Box",
     "disponible": true,
     "precio": "210,00 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-op-17-the-worlds-strongest-warriors-booster-box/?add-to-cart=51676"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=51676"
    },
    "https://www.homelands.es/producto/one-piece-premium-card-collection-best-selection-vol-6/": {
     "titulo": "One Piece – Premium Card Collection – Best Selection Vol.6",
@@ -4100,19 +4100,19 @@
     "titulo": "One Piece – Heroines Special Set",
     "disponible": true,
     "precio": "160,00 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-heroines-special-set/?add-to-cart=53092"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=53092"
    },
    "https://www.homelands.es/producto/one-piece-bandai-premium-premium-card-collection-live-action-edition-vol-2-baroque-works/": {
-    "titulo": "One Piece – Bandai Premium – Premium Card Collection -Live Action Edition vol.2 Baroque Works-",
+    "titulo": "One Piece – Bandai Premium – Premium Card Collection -Live Action Edition vol.2 Baroque Works",
     "disponible": true,
     "precio": "28,95 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-bandai-premium-premium-card-collection-live-action-edition-vol-2-baroque-works/?add-to-cart=55436"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=55436"
    },
    "https://www.homelands.es/producto/one-piece-bandai-premium-premium-card-collection-live-action-edition-vol-2-straw-hat-crew/": {
-    "titulo": "One Piece – Bandai Premium – Premium Card Collection -Live Action Edition vol.2 Straw Hat Crew-",
+    "titulo": "One Piece – Bandai Premium – Premium Card Collection -Live Action Edition vol.2 Straw Hat Crew",
     "disponible": true,
-    "precio": "28,95 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-bandai-premium-premium-card-collection-live-action-edition-vol-2-straw-hat-crew/?add-to-cart=55430"
+    "precio": "49,95 €",
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=55650"
    },
    "https://www.homelands.es/producto/one-piece-gc-2026-heroines-gift-collection/": {
     "titulo": "One Piece – GC-2026 – Heroines: Gift Collection",
@@ -4130,31 +4130,31 @@
     "titulo": "One Piece – TS-03 Mini Case Set – Hancock V1",
     "disponible": true,
     "precio": "35,00 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-hancock-v1/?add-to-cart=54171"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=54171"
    },
    "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-shanks-v2/": {
     "titulo": "One Piece – TS-03 Mini Case Set – Shanks V2",
     "disponible": true,
     "precio": "35,00 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-shanks-v2/?add-to-cart=54169"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=54169"
    },
    "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-shanks-v1/": {
     "titulo": "One Piece – TS-03 Mini Case Set – Shanks V1",
     "disponible": true,
     "precio": "35,00 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-shanks-v1/?add-to-cart=54167"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=54167"
    },
    "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-luffy-v2/": {
     "titulo": "One Piece – TS-03 Mini Case Set – Luffy V2",
     "disponible": true,
     "precio": "35,00 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-luffy-v2/?add-to-cart=54165"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=54165"
    },
    "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-luffy-v1/": {
     "titulo": "One Piece – TS-03 Mini Case Set – Luffy V1",
     "disponible": true,
     "precio": "35,00 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-ts-03-mini-case-set-luffy-v1/?add-to-cart=54163"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=54163"
    },
    "https://www.homelands.es/producto/preventa-reserva-one-piece-eb-06-east-blue-booster-box/": {
     "titulo": "[PREVENTA / RESERVA] One Piece – EB-06 – East Blue Booster Box",
@@ -4163,16 +4163,16 @@
     "carrito": "https://www.homelands.es/producto/preventa-reserva-one-piece-eb-06-east-blue-booster-box/?add-to-cart=55655"
    },
    "https://www.homelands.es/producto/one-piece-ib-10-illustration-box-10-benn-beckman-shanks/": {
-    "titulo": "One Piece – IB-10 – Illustration Box 10 (Benn.Beckman / Shanks)",
+    "titulo": "PREVENTA One Piece – IB-10 – Illustration Box 10 (Benn.Beckman / Shanks)",
     "disponible": true,
     "precio": "49,95 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-ib-10-illustration-box-10-benn-beckman-shanks/?add-to-cart=55650"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=55650"
    },
    "https://www.homelands.es/producto/one-piece-ib-09-illustration-box-09-sanji-pudding/": {
-    "titulo": "One Piece – IB-09 – Illustration Box 09 (Sanji / Pudding)",
+    "titulo": "PREVENTA One Piece – IB-09 – Illustration Box 09 (Sanji / Pudding)",
     "disponible": true,
     "precio": "49,95 €",
-    "carrito": "https://www.homelands.es/producto/one-piece-ib-09-illustration-box-09-sanji-pudding/?add-to-cart=55647"
+    "carrito": "https://www.homelands.es/categoria-producto/juegos-de-cartas/one-piece-card-game/?add-to-cart=55647"
    }
   },
   "vicoltcg.com": {
@@ -4249,7 +4249,7 @@
    "https://lacuevaroja.com/one-piece-card-game/opcg-case-booster-box-op23-en": {
     "titulo": "OPCG: Case Booster Box OP23 EN",
     "disponible": true,
-    "precio": "1.800,00 €",
+    "precio": "1.500,00 €",
     "carrito": "https://lacuevaroja.com/index.php?controller=cart&add=1&id_product=183705&id_product_attribute=0&token=1c0665ab27c4f5868a38ec78453ac8bc"
    },
    "https://lacuevaroja.com/one-piece-card-game/opcg-case-booster-box-peb01-en": {
@@ -4439,7 +4439,7 @@
    "https://lacuevaroja.com/one-piece-card-game/opcg-case-booster-box-op13-en": {
     "titulo": "OPCG: Case Booster Box OP13 EN",
     "disponible": true,
-    "precio": "3.800,00 €",
+    "precio": "3.500,00 €",
     "carrito": "https://lacuevaroja.com/index.php?controller=cart&add=1&id_product=170683&id_product_attribute=0&token=1c0665ab27c4f5868a38ec78453ac8bc"
    },
    "https://lacuevaroja.com/one-piece-card-game/opcg-case-booster-box-op12-en-preventa-": {
@@ -4521,6 +4521,19 @@
     "disponible": false,
     "precio": "2.500,00 €",
     "carrito": "https://lacuevaroja.com/index.php?controller=cart&add=1&id_product=168851&id_product_attribute=0&token=1c0665ab27c4f5868a38ec78453ac8bc"
+   },
+   "https://lacuevaroja.com/one-piece-card-game/one-piece-tcg-premium-card-collection-best-selection-vol6": {
+    "titulo": "one piece tcg premium card collection best selection vol6",
+    "disponible": true,
+    "precio": "40,00 €",
+    "carrito": "https://lacuevaroja.com/index.php?controller=cart&add=1&id_product=184281&id_product_attribute=0&token=1c0665ab27c4f5868a38ec78453ac8bc",
+    "corto": true
+   },
+   "https://lacuevaroja.com/one-piece-card-game/opcg-case-booster-box-op24-en": {
+    "titulo": "OPCG: Case Booster Box OP24 EN",
+    "disponible": true,
+    "precio": "1.500,00 €",
+    "carrito": "https://lacuevaroja.com/index.php?controller=cart&add=1&id_product=184280&id_product_attribute=0&token=1c0665ab27c4f5868a38ec78453ac8bc"
    }
   },
   "dungeonmarvels.com": {
@@ -6582,33 +6595,33 @@
   "empiregames.es": 0,
   "ingeniobcn.com": 0,
   "cartinhabrilhante.com": 0,
-  "manavortex.es": 0,
+  "manavortex.es": 1,
   "montalfan.com": 0,
   "somniacrevillent.com": 0,
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 36,
+  "tcgfusion.com": 37,
   "homelands.es": 0,
   "vicoltcg.com": 0,
   "kurogami.com": 0,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 15,
+  "dungeonmarvels.com": 16,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 36,
+  "cartooncorp.net": 37,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
   "latiendascum.com": 0,
   "quinto-elemento.es": 0,
-  "garhis.es": 36,
+  "garhis.es": 37,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 36,
+  "collectorage.com": 37,
   "topdeck.es": 0,
-  "frikibunker.es": 36,
-  "only-cards.com": 28,
-  "herofreaks.com": 36
+  "frikibunker.es": 37,
+  "only-cards.com": 29,
+  "herofreaks.com": 37
  },
  "repos": {
   "zialtcg.com": [
