@@ -1168,9 +1168,9 @@
     "carrito": "https://cardlantis.de/cart/add?id=57101942456702&quantity=1"
    },
    "https://cardlantis.de/products/one-piece-3d-pvc-taschenanhanger-serie-4-display-24-preorder-eta-25-03-2027": {
-    "titulo": "One Piece 3D PVC-Taschenanhänger Serie 4 Display (24) - Preorder - ETA: 25.03.2027",
+    "titulo": "One Piece 3D PVC-Taschenanhänger Serie 4 Display (24) - Preorder - ETA: 03.04.2027",
     "disponible": true,
-    "precio": "139,63 €",
+    "precio": "142,52 €",
     "carrito": "https://cardlantis.de/cart/add?id=58489653592446&quantity=1"
    },
    "https://cardlantis.de/products/one-piece-noir-edge-collection-pvc-figur-sabo-25-cm-preorder-eta-25-10-2027": {
@@ -1200,7 +1200,7 @@
    "https://cardlantis.de/products/one-piece-pocket-hero-schlusselanhanger-series-2-display-12-preorder-eta-25-09-2025": {
     "titulo": "One Piece Pocket Hero Schlüsselanhänger Series 2 Display (12)          - Versand: 7 Tage nach Bestellung",
     "disponible": true,
-    "precio": "79,54 €",
+    "precio": "81,17 €",
     "carrito": "https://cardlantis.de/cart/add?id=56011878138238&quantity=1"
    },
    "https://cardlantis.de/products/one-piece-card-game-kingdoms-of-intrigue-booster-box-op-04-englisch-sofort-lieferbar": {
@@ -1378,7 +1378,7 @@
    "https://spaceshiptcg.com/products/one-piece-card-game-op-18-booster-box-display-24-packs-english-copia": {
     "titulo": "One Piece Card Game: OP-18 CASE - English",
     "disponible": false,
-    "precio": "2.762,00 €",
+    "precio": "2.761,00 €",
     "carrito": "https://spaceshiptcg.com/cart/add?id=61638882165070&quantity=1"
    },
    "https://spaceshiptcg.com/products/one-piece-card-game-op-18-booster-box-display-english": {
@@ -1651,7 +1651,7 @@
    },
    "https://factorycardstcg.com/products/one-piece-gift-collection-heroines": {
     "titulo": "One Piece - Gift Collection Heroines",
-    "disponible": true,
+    "disponible": false,
     "precio": "50,00 €",
     "carrito": "https://factorycardstcg.com/cart/add?id=57583981199625&quantity=1"
    },
@@ -2174,7 +2174,7 @@
     "carrito": "https://sarumangames.es/cart/add?id=56607481954683&quantity=1"
    },
    "https://sarumangames.es/products/one-piece-tcg-illustration-box-ib-10": {
-    "titulo": "RESERVA - ONE PIECE TCG: Illustration Box IB-10",
+    "titulo": "ONE PIECE TCG: Illustration Box IB-10",
     "disponible": true,
     "precio": "28,00 €",
     "carrito": "https://sarumangames.es/cart/add?id=56607482904955&quantity=1"
@@ -3654,6 +3654,12 @@
     "disponible": false,
     "precio": "34,95 €",
     "carrito": null
+   },
+   "https://www.cartinhabrilhante.com/tienda/illustration-box-ib-10-ingles-one-piece-card-game/": {
+    "titulo": "Avísame cuando vuelva",
+    "disponible": false,
+    "precio": "34,95 €",
+    "carrito": null
    }
   },
   "manavortex.es": {
@@ -3893,7 +3899,7 @@
    },
    "https://manavortex.es/product/illustration-box-vol-10-shanks-benn-beckman-one-piece-card-game/": {
     "titulo": "Illustration Box Vol. 10 «Shanks/Benn Beckman» – One Piece Card Game",
-    "disponible": true,
+    "disponible": false,
     "precio": "35,90 €",
     "carrito": "https://manavortex.es/product/illustration-box-vol-10-shanks-benn-beckman-one-piece-card-game/?add-to-cart=67298"
    },
@@ -5809,7 +5815,7 @@
    },
    "https://minasdemoria.com/juegos-de-cartas-coleccionables/16770-op---one-piece-card-game-illustration-box-ib-09---en.html": {
     "titulo": "OP - One Piece Card Game Illustration Box IB-09 - EN",
-    "disponible": true,
+    "disponible": false,
     "precio": "30,00 €",
     "carrito": "https://minasdemoria.com/index.php?controller=cart&add=1&id_product=16770&id_product_attribute=0&token=1072b5d12e4583c96c2c8c50771da2ce"
    }
@@ -6838,7 +6844,7 @@
    "https://somniacrevillent.com/producto/gift-collection-one-piece-heroines-gc-2026/": {
     "titulo": "Gift Collection -One Piece Heroines- [GC-2026]",
     "disponible": true,
-    "precio": "69,95 €",
+    "precio": "79,95 €",
     "carrito": "https://somniacrevillent.com/producto/gift-collection-one-piece-heroines-gc-2026/?add-to-cart=11433"
    }
   }
@@ -6856,11 +6862,11 @@
   "sarumangames.es": 0,
   "kabenzots.com": 0,
   "flashstore.es": 0,
-  "arte9.com": 0,
+  "arte9.com": 1,
   "pocketpiecetcg.com": 0,
   "zialtcg.com": 0,
   "empiregames.es": 0,
-  "ingeniobcn.com": 3,
+  "ingeniobcn.com": 4,
   "cartinhabrilhante.com": 0,
   "manavortex.es": 0,
   "montalfan.com": 0,
@@ -6868,27 +6874,27 @@
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 50,
-  "homelands.es": 1,
+  "tcgfusion.com": 51,
+  "homelands.es": 0,
   "vicoltcg.com": 0,
-  "kurogami.com": 8,
+  "kurogami.com": 9,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 3,
+  "dungeonmarvels.com": 4,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 50,
+  "cartooncorp.net": 51,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
   "latiendascum.com": 0,
   "quinto-elemento.es": 0,
-  "garhis.es": 50,
+  "garhis.es": 51,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 50,
+  "collectorage.com": 51,
   "topdeck.es": 0,
-  "frikibunker.es": 50,
-  "only-cards.com": 42,
-  "herofreaks.com": 50
+  "frikibunker.es": 51,
+  "only-cards.com": 43,
+  "herofreaks.com": 51
  },
  "repos": {
   "zialtcg.com": [
