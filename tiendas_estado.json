@@ -5809,7 +5809,7 @@
    },
    "https://minasdemoria.com/juegos-de-cartas-coleccionables/16770-op---one-piece-card-game-illustration-box-ib-09---en.html": {
     "titulo": "OP - One Piece Card Game Illustration Box IB-09 - EN",
-    "disponible": false,
+    "disponible": true,
     "precio": "30,00 €",
     "carrito": "https://minasdemoria.com/index.php?controller=cart&add=1&id_product=16770&id_product_attribute=0&token=1072b5d12e4583c96c2c8c50771da2ce"
    }
@@ -6860,7 +6860,7 @@
   "pocketpiecetcg.com": 0,
   "zialtcg.com": 0,
   "empiregames.es": 0,
-  "ingeniobcn.com": 2,
+  "ingeniobcn.com": 3,
   "cartinhabrilhante.com": 0,
   "manavortex.es": 0,
   "montalfan.com": 0,
@@ -6868,27 +6868,27 @@
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 49,
-  "homelands.es": 0,
+  "tcgfusion.com": 50,
+  "homelands.es": 1,
   "vicoltcg.com": 0,
-  "kurogami.com": 7,
+  "kurogami.com": 8,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 2,
+  "dungeonmarvels.com": 3,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 49,
+  "cartooncorp.net": 50,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
   "latiendascum.com": 0,
   "quinto-elemento.es": 0,
-  "garhis.es": 49,
+  "garhis.es": 50,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 49,
+  "collectorage.com": 50,
   "topdeck.es": 0,
-  "frikibunker.es": 49,
-  "only-cards.com": 41,
-  "herofreaks.com": 49
+  "frikibunker.es": 50,
+  "only-cards.com": 42,
+  "herofreaks.com": 50
  },
  "repos": {
   "zialtcg.com": [
@@ -6910,7 +6910,8 @@
    "2026-11-22T16:21",
    "2026-11-22T16:21",
    "2026-11-27T23:21",
-   "2026-11-28T14:01"
+   "2026-11-28T14:01",
+   "2026-12-05T07:55"
   ],
   "arte9.com": [
    "2026-11-18T21:19",
