@@ -4238,13 +4238,13 @@
    "https://montalfan.com/producto/one-piece-card-game-illustration-box-ib-10/": {
     "titulo": "One Piece Card Game Illustration Box IB-10",
     "disponible": true,
-    "precio": "34,99 €",
+    "precio": "31,99 €",
     "carrito": "https://montalfan.com/producto/one-piece-card-game-illustration-box-ib-10/?add-to-cart=39087"
    },
    "https://montalfan.com/producto/one-piece-card-game-illustration-box-ib-09/": {
-    "titulo": "One Piece Card Game Illustration Box IB-09 RESERVA",
-    "disponible": false,
-    "precio": "1,00 €",
+    "titulo": "One Piece Card Game Illustration Box IB-09",
+    "disponible": true,
+    "precio": "31,99 €",
     "carrito": "https://montalfan.com/producto/one-piece-card-game-illustration-box-ib-09/?add-to-cart=39085"
    },
    "https://montalfan.com/producto/one-piece-card-game-set-sail-deck-sd-01-reserva/": {
@@ -4267,7 +4267,7 @@
    },
    "https://montalfan.com/producto/one-piece-card-game-op17-booster-box/": {
     "titulo": "One Piece Card Game – OP17 – Booster Box – RESERVA",
-    "disponible": false,
+    "disponible": true,
     "precio": "199,99 €",
     "carrito": "https://montalfan.com/producto/one-piece-card-game-op17-booster-box/?add-to-cart=38723"
    },
@@ -4570,8 +4570,8 @@
    "https://www.homelands.es/producto/%f0%9f%94%a5-preventa-reserva-one-piece-adventure-on-the-island-of-the-gods-op15-booster-box/": {
     "titulo": ".🔥 One Piece – Adventure on the Island of the Gods – OP15 Booster Box",
     "disponible": true,
-    "precio": "200,00 €",
-    "carrito": "https://www.homelands.es/page/3/?post_type=product&s=one+piece&add-to-cart=46814"
+    "precio": "49,95 €",
+    "carrito": "https://www.homelands.es/page/2/?post_type=product&s=one+piece&add-to-cart=51094"
    },
    "https://www.homelands.es/producto/one-piece-illustration-box-vol-6/": {
     "titulo": "One Piece – Illustration Box Vol. 6",
@@ -5984,13 +5984,13 @@
    "https://minasdemoria.com/juegos-de-cartas-coleccionables/13416-op-one-piece-card-game-premium-card-collection-best-selection-vol6-en.html": {
     "titulo": "OP - One Piece Card Game Premium Card Collection -Best Selection Vol.6 - EN",
     "disponible": true,
-    "precio": "45,00 €",
+    "precio": "40,00 €",
     "carrito": "https://minasdemoria.com/index.php?controller=cart&add=1&id_product=13416&id_product_attribute=0&token=1072b5d12e4583c96c2c8c50771da2ce"
    },
    "https://minasdemoria.com/juegos-de-cartas-coleccionables/11580-op-one-piece-card-game-premium-card-collection-best-selection-vol5-en.html": {
     "titulo": "OP - One Piece Card Game Premium Card Collection -Best Selection Vol.5- EN",
     "disponible": true,
-    "precio": "60,00 €",
+    "precio": "40,00 €",
     "carrito": "https://minasdemoria.com/index.php?controller=cart&add=1&id_product=11580&id_product_attribute=0&token=1072b5d12e4583c96c2c8c50771da2ce"
    },
    "https://minasdemoria.com/juegos-de-cartas-coleccionables/10970-op-case-de-op-one-piece-card-game-op-16-booster-display-24-packs-en.html": {
@@ -6627,7 +6627,7 @@
    },
    "https://latiendascum.com/one-piece-tcg/11266-op18-display-9981804513693.html": {
     "titulo": "OP18 Display",
-    "disponible": false,
+    "disponible": true,
     "precio": "144,00 €",
     "carrito": "https://latiendascum.com/index.php?controller=cart&add=1&id_product=11266&id_product_attribute=0&token=d68b4c12a12223a508430820b388bd6b"
    },
@@ -6642,6 +6642,12 @@
     "disponible": true,
     "precio": "30,00 €",
     "carrito": "https://latiendascum.com/index.php?controller=cart&add=1&id_product=12098&id_product_attribute=0&token=d68b4c12a12223a508430820b388bd6b"
+   },
+   "https://latiendascum.com/one-piece-tcg/11107-eb05-display-9981804513556.html": {
+    "titulo": "EB05 Display",
+    "disponible": true,
+    "precio": "144,00 €",
+    "carrito": "https://latiendascum.com/index.php?controller=cart&add=1&id_product=11107&id_product_attribute=0&token=d68b4c12a12223a508430820b388bd6b"
    }
   },
   "quinto-elemento.es": {
@@ -7179,7 +7185,7 @@
    },
    "https://somniacrevillent.com/producto/sobre-one-piece-op-16-the-time-of-battle/": {
     "titulo": "Sobre One Piece [OP-16] -The Time of Battle-",
-    "disponible": true,
+    "disponible": false,
     "precio": "6,95 €",
     "carrito": "https://somniacrevillent.com/producto/sobre-one-piece-op-16-the-time-of-battle/?add-to-cart=11144"
    },
@@ -7240,27 +7246,27 @@
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 65,
+  "tcgfusion.com": 66,
   "homelands.es": 0,
   "vicoltcg.com": 0,
-  "kurogami.com": 23,
+  "kurogami.com": 24,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 10,
+  "dungeonmarvels.com": 11,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 65,
+  "cartooncorp.net": 66,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
   "latiendascum.com": 0,
   "quinto-elemento.es": 0,
-  "garhis.es": 65,
+  "garhis.es": 66,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 65,
+  "collectorage.com": 66,
   "topdeck.es": 0,
-  "frikibunker.es": 65,
+  "frikibunker.es": 66,
   "only-cards.com": 0,
-  "herofreaks.com": 65
+  "herofreaks.com": 66
  },
  "repos": {
   "zialtcg.com": [
@@ -7374,7 +7380,9 @@
    "2026-11-23T22:56",
    "2026-11-26T22:56",
    "2026-11-29T19:19",
-   "2026-12-12T02:56"
+   "2026-12-12T02:56",
+   "2026-12-13T07:30",
+   "2026-12-13T07:30"
   ],
   "lacuevaroja.com": [
    "2026-11-22T16:21",
@@ -7407,7 +7415,8 @@
    "2026-12-10T03:48"
   ],
   "latiendascum.com": [
-   "2026-12-12T17:57"
+   "2026-12-12T17:57",
+   "2026-12-13T07:30"
   ]
  }
 }
