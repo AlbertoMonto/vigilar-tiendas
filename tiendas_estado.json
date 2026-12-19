@@ -994,7 +994,7 @@
    "https://universetcg.com/products/one-piece-card-game-op-20-booster-box-case-12-boxes-english": {
     "titulo": "One Piece Card Game OP-20 Booster Box Case (12 Boxes)",
     "disponible": true,
-    "precio": "3.134,00 €",
+    "precio": "3.135,00 €",
     "carrito": "https://universetcg.com/cart/add?id=55591834321237&quantity=1"
    },
    "https://universetcg.com/products/one-piece-card-game-op-20-booster-box-24-packs-english": {
@@ -1258,7 +1258,7 @@
     "carrito": "https://cardlantis.de/cart/add?id=57909862859134&quantity=1"
    },
    "https://cardlantis.de/products/one-piece-aufbewahrungsbox-luffy-jolly-roger-preorder-eta-27-10-2025": {
-    "titulo": "One Piece Aufbewahrungsbox Luffy Jolly Roger - Preorder - ETA: 09.03.2027",
+    "titulo": "One Piece Aufbewahrungsbox Luffy Jolly Roger - Preorder - ETA: 31.01.2027",
     "disponible": true,
     "precio": "54,59 €",
     "carrito": "https://cardlantis.de/cart/add?id=56101863522686&quantity=1"
@@ -1717,8 +1717,8 @@
    },
    "https://factorycardstcg.com/products/one-piece-op17-the-worlds-strongest-warriors-booster-box": {
     "titulo": "One Piece - OP17 The World's Strongest Warriors Booster Box",
-    "disponible": false,
-    "precio": "135,00 €",
+    "disponible": true,
+    "precio": "175,00 €",
     "carrito": "https://factorycardstcg.com/cart/add?id=57278274273545&quantity=1"
    }
   },
@@ -3437,7 +3437,7 @@
     "titulo": "Model Kit: One Piece – Grand Ship Collection – Oro Jackson",
     "disponible": true,
     "precio": "29,95 €",
-    "carrito": "https://www.empiregames.es/page/3?s=one+piece&post_type=product&add-to-cart=231308"
+    "carrito": "https://www.empiregames.es/page/2?s=one+piece&post_type=product&add-to-cart=231308"
    },
    "https://www.empiregames.es/producto/model-kit-one-piece-grand-ship-collection-spade-pirates-ship": {
     "titulo": "Model Kit: One Piece – Grand Ship Collection – Spade Pirates’ Ship",
@@ -4837,7 +4837,7 @@
    },
    "https://lacuevaroja.com/one-piece-card-game/opcg-case-booster-box-peb01-en": {
     "titulo": "opcg case booster box peb01 en",
-    "disponible": true,
+    "disponible": false,
     "precio": "2.500,00 €",
     "carrito": "https://lacuevaroja.com/index.php?controller=cart&add=1&id_product=182783&id_product_attribute=0&token=1c0665ab27c4f5868a38ec78453ac8bc",
     "corto": true
@@ -5939,7 +5939,7 @@
    },
    "https://dashu.es/es/inicio/7296-sobre-one-piece-tcg-the-best-vol2-1-sobre-japones.html": {
     "titulo": "Sobre One Piece TCG The Best vol.2 - 1 Sobre Japonés",
-    "disponible": true,
+    "disponible": false,
     "precio": "12,95 €",
     "carrito": "https://dashu.es/index.php?controller=cart&add=1&id_product=7296&id_product_attribute=0&token=7cf2d8fff43dd100b02da8bdbb25cd02"
    },
@@ -6753,7 +6753,7 @@
    },
    "https://latiendascum.com/one-piece-tcg/11266-op18-display-810199503806.html": {
     "titulo": "OP18 Display",
-    "disponible": true,
+    "disponible": false,
     "precio": "144,00 €",
     "carrito": "https://latiendascum.com/index.php?controller=cart&add=1&id_product=11266&id_product_attribute=0&token=d68b4c12a12223a508430820b388bd6b"
    }
@@ -7354,27 +7354,27 @@
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 81,
+  "tcgfusion.com": 82,
   "homelands.es": 0,
-  "vicoltcg.com": 11,
+  "vicoltcg.com": 12,
   "kurogami.com": 0,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 8,
+  "dungeonmarvels.com": 9,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 81,
+  "cartooncorp.net": 82,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
   "latiendascum.com": 0,
   "quinto-elemento.es": 0,
-  "garhis.es": 81,
+  "garhis.es": 82,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 81,
+  "collectorage.com": 82,
   "topdeck.es": 0,
-  "frikibunker.es": 81,
-  "only-cards.com": 12,
-  "herofreaks.com": 81
+  "frikibunker.es": 82,
+  "only-cards.com": 13,
+  "herofreaks.com": 82
  },
  "repos": {
   "zialtcg.com": [
@@ -7475,7 +7475,8 @@
    "2026-11-28T14:01",
    "2026-11-29T11:03",
    "2026-12-07T13:03",
-   "2026-12-15T08:27"
+   "2026-12-15T08:27",
+   "2026-12-19T15:57"
   ],
   "miceliongames.com": [
    "2026-11-20T09:07",
