@@ -6217,7 +6217,7 @@
    },
    "https://minasdemoria.com/juegos-de-cartas-coleccionables/16617-op---one-piece-card-game-gift-collection-one-piece-heroines---en.html": {
     "titulo": "OP - One Piece Card Game Gift Collection ONE PIECE Heroines - EN",
-    "disponible": false,
+    "disponible": true,
     "precio": "60,00 €",
     "carrito": "https://minasdemoria.com/index.php?controller=cart&add=1&id_product=16617&id_product_attribute=0&token=1072b5d12e4583c96c2c8c50771da2ce"
    },
@@ -7354,27 +7354,27 @@
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 80,
+  "tcgfusion.com": 81,
   "homelands.es": 0,
-  "vicoltcg.com": 10,
+  "vicoltcg.com": 11,
   "kurogami.com": 0,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 7,
+  "dungeonmarvels.com": 8,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 80,
+  "cartooncorp.net": 81,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
   "latiendascum.com": 0,
   "quinto-elemento.es": 0,
-  "garhis.es": 80,
+  "garhis.es": 81,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 80,
+  "collectorage.com": 81,
   "topdeck.es": 0,
-  "frikibunker.es": 80,
-  "only-cards.com": 11,
-  "herofreaks.com": 80
+  "frikibunker.es": 81,
+  "only-cards.com": 12,
+  "herofreaks.com": 81
  },
  "repos": {
   "zialtcg.com": [
@@ -7401,7 +7401,8 @@
    "2026-12-05T07:55",
    "2026-12-08T14:09",
    "2026-12-08T14:09",
-   "2026-12-16T03:55"
+   "2026-12-16T03:55",
+   "2026-12-19T05:43"
   ],
   "arte9.com": [
    "2026-11-18T21:19",
