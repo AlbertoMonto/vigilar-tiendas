@@ -3766,28 +3766,28 @@
     "carrito": "https://www.ingeniobcn.com/juegos-de-cartas/jc-tcg/one-piece-gift-illustration-box-vol-10/?add-to-cart=987504481"
    },
    "https://www.ingeniobcn.com/tcg/one-piece/otros-one-piece/one-piece-gift-illustration-box-vol-09/": {
-    "titulo": "Cancelar la respuesta",
+    "titulo": "Gift Illustration Box Vol. 09",
     "disponible": true,
-    "precio": "39,95 €",
+    "precio": null,
     "carrito": null
    },
    "https://www.ingeniobcn.com/tcg/one-piece/otros-one-piece/one-piece-gift-illustration-box-vol-10/": {
-    "titulo": "Cancelar la respuesta",
+    "titulo": "Gift Illustration Box Vol. 10",
     "disponible": true,
-    "precio": "39,95 €",
+    "precio": null,
     "carrito": null
    },
    "https://www.ingeniobcn.com/tcg/one-piece/sobres-one-piece/one-piece-the-dominance-of-god-booster-box/": {
     "titulo": "The Dominance of God Booster Box",
     "disponible": true,
-    "precio": "159,95 €",
+    "precio": null,
     "carrito": null
    },
    "https://www.ingeniobcn.com/tcg/one-piece-heroines-edition-vol-2-booster-box/": {
-    "titulo": "One Piece Heroines Edition Vol. 2 Booster Box",
+    "titulo": "Heroines Edition Vol. 2 Booster Box",
     "disponible": true,
-    "precio": "189,95 €",
-    "carrito": "https://www.ingeniobcn.com/tcg/one-piece-heroines-edition-vol-2-booster-box/?add-to-cart=987503941"
+    "precio": null,
+    "carrito": null
    },
    "https://www.ingeniobcn.com/tcg/one-piece/sobres-one-piece/one-piece-the-worlds-strongest-warriors-booster-box/": {
     "titulo": "One Piece The World’s Strongest Warriors Booster Box",
@@ -4371,7 +4371,7 @@
     "titulo": "Caja – Spark of Rebellion – Star Wars Unlimited",
     "disponible": true,
     "precio": "74,95 €",
-    "carrito": "https://geeklogia.shop/tienda/trading-card-games/one-piece-card-game/producto-sellado-one-piece-card-game/one-piece-starter-deck-st35-sabo-english/?add-to-cart=8980"
+    "carrito": "https://geeklogia.shop/tienda/trading-card-games/otros/caja-sparl-of-rebellion-star-wars-unlimited/?add-to-cart=8980"
    },
    "https://geeklogia.shop/tienda/trading-card-games/one-piece-card-game/producto-sellado-one-piece-card-game/one-piece-card-game-premium-card-collection-live-action-edition-vol-2-straw-hats-en-copia/": {
     "titulo": "One Piece Card Game Premium Card Collection Live Action Edition Vol.2 Straw Hat Crew – EN",
@@ -4390,6 +4390,18 @@
     "disponible": true,
     "precio": "140,00 €",
     "carrito": "https://geeklogia.shop/tienda/trading-card-games/one-piece-card-game/producto-sellado-one-piece-card-game/one-piece-card-game-op-18-the-dominance-of-god-booster-display-24-sobres-copia/?add-to-cart=13119"
+   },
+   "https://geeklogia.shop/tienda/trading-card-games/otros/caja-twilight-of-yhe-republic-star-wars-unlimited/": {
+    "titulo": "Caja – Twilight of the Republic – Star Wars Unlimited",
+    "disponible": true,
+    "precio": "74,95 €",
+    "carrito": "https://geeklogia.shop/tienda/trading-card-games/otros/caja-twilight-of-yhe-republic-star-wars-unlimited/?add-to-cart=9011"
+   },
+   "https://geeklogia.shop/tienda/trading-card-games/otros/caja-shadows-of-the-galaxy-star-wars-unlimited/": {
+    "titulo": "Caja – Shadows of the Galaxy – Star Wars Unlimited",
+    "disponible": true,
+    "precio": "74,95 €",
+    "carrito": "https://geeklogia.shop/tienda/trading-card-games/otros/caja-shadows-of-the-galaxy-star-wars-unlimited/?add-to-cart=9009"
    }
   },
   "comicstores.es": {
@@ -7366,27 +7378,27 @@
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 83,
+  "tcgfusion.com": 84,
   "homelands.es": 0,
-  "vicoltcg.com": 13,
+  "vicoltcg.com": 14,
   "kurogami.com": 0,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 10,
+  "dungeonmarvels.com": 11,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 83,
+  "cartooncorp.net": 84,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
   "latiendascum.com": 0,
   "quinto-elemento.es": 0,
-  "garhis.es": 83,
+  "garhis.es": 84,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 83,
+  "collectorage.com": 84,
   "topdeck.es": 0,
-  "frikibunker.es": 83,
-  "only-cards.com": 14,
-  "herofreaks.com": 83
+  "frikibunker.es": 84,
+  "only-cards.com": 15,
+  "herofreaks.com": 84
  },
  "repos": {
   "zialtcg.com": [
