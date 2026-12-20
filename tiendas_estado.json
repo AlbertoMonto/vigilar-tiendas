@@ -3766,21 +3766,21 @@
     "carrito": "https://www.ingeniobcn.com/juegos-de-cartas/jc-tcg/one-piece-gift-illustration-box-vol-10/?add-to-cart=987504481"
    },
    "https://www.ingeniobcn.com/tcg/one-piece/otros-one-piece/one-piece-gift-illustration-box-vol-09/": {
-    "titulo": "Gift Illustration Box Vol. 09",
+    "titulo": "Cancelar la respuesta",
     "disponible": true,
-    "precio": null,
+    "precio": "39,95 €",
     "carrito": null
    },
    "https://www.ingeniobcn.com/tcg/one-piece/otros-one-piece/one-piece-gift-illustration-box-vol-10/": {
-    "titulo": "Gift Illustration Box Vol. 10",
+    "titulo": "Cancelar la respuesta",
     "disponible": true,
-    "precio": null,
+    "precio": "39,95 €",
     "carrito": null
    },
    "https://www.ingeniobcn.com/tcg/one-piece/sobres-one-piece/one-piece-the-dominance-of-god-booster-box/": {
-    "titulo": "The Dominance of God Booster Box",
+    "titulo": "Cancelar la respuesta",
     "disponible": true,
-    "precio": null,
+    "precio": "159,95 €",
     "carrito": null
    },
    "https://www.ingeniobcn.com/tcg/one-piece-heroines-edition-vol-2-booster-box/": {
@@ -4131,7 +4131,7 @@
    },
    "https://manavortex.es/product/one-piece-tcg-devil-fruits-collection-volume-3-df-03/": {
     "titulo": "ONE PIECE TCG: DEVIL FRUITS COLLECTION VOLUME 3 (DF-03)",
-    "disponible": true,
+    "disponible": false,
     "precio": "39,90 €",
     "carrito": "https://manavortex.es/product/one-piece-tcg-devil-fruits-collection-volume-3-df-03/?add-to-cart=42652"
    },
@@ -5327,7 +5327,7 @@
    "https://dungeonmarvels.com/one-piece-tcg-heroines-edition-vol2-booster-display-24-103693.html": {
     "titulo": "one piece tcg heroines edition vol2 booster display 24 103693",
     "disponible": true,
-    "precio": "299,00 €",
+    "precio": "209,30 €",
     "carrito": "https://dungeonmarvels.com/index.php?controller=cart&add=1&id_product=103693&id_product_attribute=0&token=9afc6a58abbe5745d2504cbd4251943d",
     "corto": true
    },
@@ -5341,35 +5341,35 @@
    "https://dungeonmarvels.com/one-piece-card-game-mini-case-set-vol3-ts-03-lata-naranja-luffy-color-103877.html": {
     "titulo": "one piece card game mini case set vol3 ts 03 lata naranja luffy color 103877",
     "disponible": true,
-    "precio": "49,95 €",
+    "precio": "34,97 €",
     "carrito": "https://dungeonmarvels.com/index.php?controller=cart&add=1&id_product=103877&id_product_attribute=0&token=9afc6a58abbe5745d2504cbd4251943d",
     "corto": true
    },
    "https://dungeonmarvels.com/one-piece-card-game-mini-case-set-vol3-ts-03-lata-verde-shanks-dorada-103878.html": {
     "titulo": "one piece card game mini case set vol3 ts 03 lata verde shanks dorada 103878",
     "disponible": true,
-    "precio": "49,95 €",
+    "precio": "34,97 €",
     "carrito": "https://dungeonmarvels.com/index.php?controller=cart&add=1&id_product=103878&id_product_attribute=0&token=9afc6a58abbe5745d2504cbd4251943d",
     "corto": true
    },
    "https://dungeonmarvels.com/one-piece-card-game-mini-case-set-vol3-ts-03-lata-verde-shanks-color-103879.html": {
     "titulo": "one piece card game mini case set vol3 ts 03 lata verde shanks color 103879",
     "disponible": true,
-    "precio": "49,95 €",
+    "precio": "34,97 €",
     "carrito": "https://dungeonmarvels.com/index.php?controller=cart&add=1&id_product=103879&id_product_attribute=0&token=9afc6a58abbe5745d2504cbd4251943d",
     "corto": true
    },
    "https://dungeonmarvels.com/one-piece-card-game-mini-case-set-vol3-ts-03-lata-morada-hancock-dorada-103880.html": {
     "titulo": "one piece card game mini case set vol3 ts 03 lata morada hancock dorada 103880",
     "disponible": true,
-    "precio": "49,95 €",
+    "precio": "34,97 €",
     "carrito": "https://dungeonmarvels.com/index.php?controller=cart&add=1&id_product=103880&id_product_attribute=0&token=9afc6a58abbe5745d2504cbd4251943d",
     "corto": true
    },
    "https://dungeonmarvels.com/one-piece-card-game-mini-case-set-vol3-ts-03-lata-rosa-hancock-color-103881.html": {
     "titulo": "one piece card game mini case set vol3 ts 03 lata rosa hancock color 103881",
     "disponible": true,
-    "precio": "49,95 €",
+    "precio": "34,97 €",
     "carrito": "https://dungeonmarvels.com/index.php?controller=cart&add=1&id_product=103881&id_product_attribute=0&token=9afc6a58abbe5745d2504cbd4251943d",
     "corto": true
    },
@@ -5466,14 +5466,14 @@
    },
    "https://dungeonmarvels.com/one-piece-tcg-premium-cards-live-action-baroque-104654.html": {
     "titulo": "One Piece TCG Premium Cards Live Action Baroque",
-    "disponible": false,
-    "precio": "24,99 €",
+    "disponible": true,
+    "precio": "29,95 €",
     "carrito": "https://dungeonmarvels.com/index.php?controller=cart&add=1&id_product=104654&id_product_attribute=0&token=9afc6a58abbe5745d2504cbd4251943d"
    },
    "https://dungeonmarvels.com/one-piece-tcg-premium-cards-live-action-straw-104655.html": {
-    "titulo": "One Piece TCG Premium Cards Live Action Straw",
-    "disponible": false,
-    "precio": "24,99 €",
+    "titulo": "One Piece TCG Premium Cards Live Action Straw Hat",
+    "disponible": true,
+    "precio": "29,99 €",
     "carrito": "https://dungeonmarvels.com/index.php?controller=cart&add=1&id_product=104655&id_product_attribute=0&token=9afc6a58abbe5745d2504cbd4251943d"
    },
    "https://dungeonmarvels.com/one-piece-tcg-illustration-box-ib-10-104706.html": {
@@ -5487,6 +5487,12 @@
     "disponible": true,
     "precio": "45,95 €",
     "carrito": "https://dungeonmarvels.com/index.php?controller=cart&add=1&id_product=104707&id_product_attribute=0&token=9afc6a58abbe5745d2504cbd4251943d"
+   },
+   "https://dungeonmarvels.com/one-piece-tcg-premium-cards-best-selection-vol7-105552.html": {
+    "titulo": "One Piece TCG Premium Cards Best Selection Vol.7",
+    "disponible": false,
+    "precio": "24,99 €",
+    "carrito": "https://dungeonmarvels.com/index.php?controller=cart&add=1&id_product=105552&id_product_attribute=0&token=9afc6a58abbe5745d2504cbd4251943d"
    }
   },
   "masterofgames.es": {
@@ -5836,7 +5842,7 @@
    },
    "https://dashu.es/es/inicio/12517-queen-mama-chanter-one-piece-grand-ship-collection-.html": {
     "titulo": "queen mama chanter one piece grand ship collection",
-    "disponible": false,
+    "disponible": true,
     "precio": "26,95 €",
     "carrito": "https://dashu.es/index.php?controller=cart&add=1&id_product=12517&id_product_attribute=0&token=7cf2d8fff43dd100b02da8bdbb25cd02",
     "corto": true
@@ -7378,27 +7384,27 @@
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 84,
+  "tcgfusion.com": 85,
   "homelands.es": 0,
-  "vicoltcg.com": 14,
+  "vicoltcg.com": 15,
   "kurogami.com": 0,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 11,
+  "dungeonmarvels.com": 0,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 84,
+  "cartooncorp.net": 85,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
-  "latiendascum.com": 0,
+  "latiendascum.com": 1,
   "quinto-elemento.es": 0,
-  "garhis.es": 84,
+  "garhis.es": 85,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 84,
+  "collectorage.com": 85,
   "topdeck.es": 0,
-  "frikibunker.es": 84,
-  "only-cards.com": 15,
-  "herofreaks.com": 84
+  "frikibunker.es": 85,
+  "only-cards.com": 16,
+  "herofreaks.com": 85
  },
  "repos": {
   "zialtcg.com": [
@@ -7562,7 +7568,8 @@
    "2026-12-17T23:59",
    "2026-12-18T11:08",
    "2026-12-18T11:08",
-   "2026-12-18T11:08"
+   "2026-12-18T11:08",
+   "2026-12-20T13:28"
   ],
   "empiregames.es": [
    "2026-12-09T00:49",
@@ -7583,6 +7590,10 @@
   "topdeck.es": [
    "2026-12-16T03:55",
    "2026-12-16T03:55"
+  ],
+  "dungeonmarvels.com": [
+   "2026-12-20T13:28",
+   "2026-12-20T13:28"
   ]
  }
 }
