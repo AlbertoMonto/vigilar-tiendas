@@ -220,7 +220,7 @@
    "https://universetcg.com/products/one-piece-card-game-eb-05-booster-box-case-12-boxes-japanese": {
     "titulo": "One Piece Card Game Extra Booster EB-05 Case (12 Booster Boxes) (Japanese)",
     "disponible": false,
-    "precio": "359,00 €",
+    "precio": "360,00 €",
     "carrito": "https://universetcg.com/cart/add?id=55592890270037&quantity=1"
    },
    "https://universetcg.com/products/one-piece-card-game-eb-05-booster-box-24-packs-japanese": {
@@ -238,7 +238,7 @@
    "https://universetcg.com/products/one-piece-card-game-op-18-booster-box-case-12-boxes-japanese": {
     "titulo": "One Piece Card Game OP-18 Booster Box Case (12 Boxes) (Japanese)",
     "disponible": false,
-    "precio": "359,00 €",
+    "precio": "360,00 €",
     "carrito": "https://universetcg.com/cart/add?id=55592889844053&quantity=1"
    },
    "https://universetcg.com/products/one-piece-card-game-op-18-booster-box-24-packs-japanese": {
@@ -975,7 +975,7 @@
    },
    "https://universetcg.com/products/one-piece-card-game-illustration-box-vol-10-ib-10-english": {
     "titulo": "One Piece Card Game Illustration Box Vol.10 (IB-10)",
-    "disponible": false,
+    "disponible": true,
     "precio": "55,00 €",
     "carrito": "https://universetcg.com/cart/add?id=55591892648277&quantity=1"
    },
@@ -1038,6 +1038,24 @@
     "disponible": true,
     "precio": "55,00 €",
     "carrito": "https://universetcg.com/cart/add?id=56242315362645&quantity=1"
+   },
+   "https://universetcg.com/products/one-piece-card-game-extra-booster-eb-07-booster-pack-english": {
+    "titulo": "One Piece Card Game Extra Booster EB-07 Booster Pack",
+    "disponible": false,
+    "precio": "11,00 €",
+    "carrito": "https://universetcg.com/cart/add?id=56478575788373&quantity=1"
+   },
+   "https://universetcg.com/products/one-piece-card-game-extra-booster-eb-07-case-12-booster-boxes-english": {
+    "titulo": "One Piece Card Game Extra Booster EB-07 Case (12 Booster Boxes)",
+    "disponible": true,
+    "precio": "3.144,00 €",
+    "carrito": "https://universetcg.com/cart/add?id=56478575690069&quantity=1"
+   },
+   "https://universetcg.com/products/one-piece-card-game-extra-booster-eb-07-booster-box-24-packs-english": {
+    "titulo": "One Piece Card Game Extra Booster EB-07 Booster Box (24 Packs)",
+    "disponible": true,
+    "precio": "262,00 €",
+    "carrito": "https://universetcg.com/cart/add?id=56478566711637&quantity=1"
    }
   },
   "cardlantis.de": {
@@ -3400,7 +3418,7 @@
    "https://www.empiregames.es/producto/one-piece-card-game-the-worlds-strongest-warriors-booster-1x-booster-op17-en": {
     "titulo": "One Piece Card Game: The World’s Strongest Warriors – Booster (1x Booster) OP17 – EN",
     "disponible": true,
-    "precio": "8,50 €",
+    "precio": "7,50 €",
     "carrito": "https://empiregames.es/?s=one+piece&post_type=product&add-to-cart=270774"
    },
    "https://www.empiregames.es/producto/one-piece-card-game-heroines-edition-vol-2-booster-1x-booster-eb-05-en": {
@@ -3436,7 +3454,7 @@
    "https://www.empiregames.es/producto/one-piece-card-game-the-worlds-strongest-warriors-booster-box-24x-booster-op17-en": {
     "titulo": "One Piece Card Game: The World’s Strongest Warriors – Booster Box (24x Booster) OP17 – EN",
     "disponible": true,
-    "precio": "199,99 €",
+    "precio": "179,99 €",
     "carrito": "https://empiregames.es/?s=one+piece&post_type=product&add-to-cart=261913"
    },
    "https://www.empiregames.es/producto/one-piece-tcg-display-acrilico-para-booster-box": {
@@ -4125,7 +4143,7 @@
    },
    "https://manavortex.es/product/op-15-booster-box-one-piece-card-game/": {
     "titulo": "OP-15 Booster Box – One Piece Card Game",
-    "disponible": true,
+    "disponible": false,
     "precio": "174,90 €",
     "carrito": "https://manavortex.es/product/op-15-booster-box-one-piece-card-game/?add-to-cart=50216"
    },
@@ -4155,7 +4173,7 @@
    },
    "https://manavortex.es/product/premium-booster-box-02-prb-02-one-piece-card-game/": {
     "titulo": "THE BEST 2 – PRB-02 – Booster Box- One Piece Card Game",
-    "disponible": true,
+    "disponible": false,
     "precio": "249,90 €",
     "carrito": "https://manavortex.es/product/premium-booster-box-02-prb-02-one-piece-card-game/?add-to-cart=39890"
    },
@@ -4515,6 +4533,12 @@
    },
    "https://comicstores.es/producto/one-piece-card-game-illustration-box-ib12-ingles_614394": {
     "titulo": "ONE PIECE CARD GAME ILLUSTRATION BOX IB12 (INGLÉS)",
+    "disponible": true,
+    "precio": null,
+    "carrito": null
+   },
+   "https://comicstores.es/producto/one-piece-card-game-extra-booster-eb07-ingles_614961": {
+    "titulo": "ONE PIECE CARD GAME EXTRA BOOSTER EB07 (INGLÉS)",
     "disponible": true,
     "precio": null,
     "carrito": null
@@ -5848,7 +5872,7 @@
    },
    "https://dashu.es/es/inicio/13273-red-force-one-piece-grand-ship-collection-bandai-hobby-model-kit.html": {
     "titulo": "Red Force. One Piece Grand Ship Collection - Bandai Hobby (Model Kit)",
-    "disponible": true,
+    "disponible": false,
     "precio": "26,95 €",
     "carrito": "https://dashu.es/index.php?controller=cart&add=1&id_product=13273&id_product_attribute=0&token=7cf2d8fff43dd100b02da8bdbb25cd02"
    },
@@ -5860,7 +5884,7 @@
    },
    "https://dashu.es/es/inicio/12517-queen-mama-chanter-one-piece-grand-ship-collection-.html": {
     "titulo": "queen mama chanter one piece grand ship collection",
-    "disponible": true,
+    "disponible": false,
     "precio": "26,95 €",
     "carrito": "https://dashu.es/index.php?controller=cart&add=1&id_product=12517&id_product_attribute=0&token=7cf2d8fff43dd100b02da8bdbb25cd02",
     "corto": true
@@ -6005,7 +6029,7 @@
    },
    "https://dashu.es/es/inicio/7790-one-piece-tcg-carring-on-his-will-op13-japones-1-booster-pack.html": {
     "titulo": "One Piece TCG - Carring on His Will - OP13 Japonés- 1 Booster Pack",
-    "disponible": true,
+    "disponible": false,
     "precio": "10,95 €",
     "carrito": "https://dashu.es/index.php?controller=cart&add=1&id_product=7790&id_product_attribute=0&token=7cf2d8fff43dd100b02da8bdbb25cd02"
    },
@@ -7282,6 +7306,12 @@
     "disponible": true,
     "precio": null,
     "carrito": null
+   },
+   "https://www.only-cards.com/shop/one-piece-op-17-the-world-s-strongest-warriors-booster-box-12-case-68": {
+    "titulo": "One Piece OP-17 The World's Strongest Warriors Booster Box. (12=Case)",
+    "disponible": true,
+    "precio": null,
+    "carrito": null
    }
   },
   "somniacrevillent.com": {
@@ -7414,27 +7444,27 @@
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 92,
+  "tcgfusion.com": 93,
   "homelands.es": 0,
-  "vicoltcg.com": 22,
+  "vicoltcg.com": 23,
   "kurogami.com": 0,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 4,
+  "dungeonmarvels.com": 5,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 92,
+  "cartooncorp.net": 93,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
-  "latiendascum.com": 0,
+  "latiendascum.com": 1,
   "quinto-elemento.es": 0,
-  "garhis.es": 92,
+  "garhis.es": 93,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 92,
+  "collectorage.com": 93,
   "topdeck.es": 0,
-  "frikibunker.es": 92,
-  "only-cards.com": 23,
-  "herofreaks.com": 92
+  "frikibunker.es": 93,
+  "only-cards.com": 0,
+  "herofreaks.com": 93
  },
  "repos": {
   "zialtcg.com": [
@@ -7599,7 +7629,8 @@
   "universetcg.com": [
    "2026-11-26T22:56",
    "2026-11-26T22:56",
-   "2026-12-03T13:33"
+   "2026-12-03T13:33",
+   "2026-12-22T18:12"
   ],
   "dashu.es": [
    "2026-12-04T08:27",
