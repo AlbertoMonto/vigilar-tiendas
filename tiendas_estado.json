@@ -4154,6 +4154,12 @@
     "disponible": false,
     "precio": "34,95 €",
     "carrito": null
+   },
+   "https://www.ingeniobcn.com/product/tcg/one-piece/sobres-one-piece/one-piece-the-worlds-strongest-warriors-booster-box/": {
+    "titulo": "The World’s Strongest Warriors Booster Box",
+    "disponible": true,
+    "precio": "219,95 €",
+    "carrito": null
    }
   },
   "cartinhabrilhante.com": {
@@ -7684,27 +7690,27 @@
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 109,
+  "tcgfusion.com": 110,
   "homelands.es": 0,
   "vicoltcg.com": 0,
   "kurogami.com": 0,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 21,
+  "dungeonmarvels.com": 22,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 109,
+  "cartooncorp.net": 110,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
   "latiendascum.com": 0,
   "quinto-elemento.es": 0,
-  "garhis.es": 109,
+  "garhis.es": 110,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 109,
+  "collectorage.com": 110,
   "topdeck.es": 0,
-  "frikibunker.es": 109,
-  "only-cards.com": 13,
-  "herofreaks.com": 109
+  "frikibunker.es": 110,
+  "only-cards.com": 14,
+  "herofreaks.com": 110
  },
  "repos": {
   "zialtcg.com": [
