@@ -34,7 +34,7 @@
    "https://universetcg.com/products/one-piece-card-game-op13-carrying-on-his-will-booster-box-en": {
     "titulo": "One Piece Card Game OP-13: Carrying On His Will – Booster Box",
     "disponible": false,
-    "precio": "382,00 €",
+    "precio": "383,00 €",
     "carrito": "https://universetcg.com/cart/add?id=56113140760917&quantity=1"
    },
    "https://universetcg.com/products/one-piece-card-game-uta-collection-english": {
@@ -220,7 +220,7 @@
    "https://universetcg.com/products/one-piece-card-game-eb-05-booster-box-case-12-boxes-japanese": {
     "titulo": "One Piece Card Game Extra Booster EB-05 Case (12 Booster Boxes) (Japanese)",
     "disponible": false,
-    "precio": "359,00 €",
+    "precio": "360,00 €",
     "carrito": "https://universetcg.com/cart/add?id=55592890270037&quantity=1"
    },
    "https://universetcg.com/products/one-piece-card-game-eb-05-booster-box-24-packs-japanese": {
@@ -238,7 +238,7 @@
    "https://universetcg.com/products/one-piece-card-game-op-18-booster-box-case-12-boxes-japanese": {
     "titulo": "One Piece Card Game OP-18 Booster Box Case (12 Boxes) (Japanese)",
     "disponible": false,
-    "precio": "359,00 €",
+    "precio": "360,00 €",
     "carrito": "https://universetcg.com/cart/add?id=55592889844053&quantity=1"
    },
    "https://universetcg.com/products/one-piece-card-game-op-18-booster-box-24-packs-japanese": {
@@ -4032,7 +4032,7 @@
    "https://www.ingeniobcn.com/product/tcg/one-piece/sobres-one-piece/one-piece-the-dominance-of-god-booster-box/": {
     "titulo": "The Dominance of God Booster Box",
     "disponible": true,
-    "precio": null,
+    "precio": "159,95 €",
     "carrito": null
    },
    "https://www.ingeniobcn.com/product/tcg/one-piece/sobres-one-piece/one-piece-500-years-into-the-future-booster-box/": {
@@ -4128,13 +4128,13 @@
    "https://www.ingeniobcn.com/product/tcg/one-piece/otros-one-piece/one-piece-gift-illustration-box-vol-09/": {
     "titulo": "Gift Illustration Box Vol. 09",
     "disponible": true,
-    "precio": null,
+    "precio": "39,95 €",
     "carrito": null
    },
    "https://www.ingeniobcn.com/product/tcg/one-piece/otros-one-piece/one-piece-gift-illustration-box-vol-10/": {
     "titulo": "Gift Illustration Box Vol. 10",
     "disponible": true,
-    "precio": null,
+    "precio": "39,95 €",
     "carrito": null
    },
    "https://www.ingeniobcn.com/product/tcg/one-piece/otros-one-piece/one-piece-gift-collection-heroines/": {
@@ -4156,9 +4156,9 @@
     "carrito": null
    },
    "https://www.ingeniobcn.com/product/tcg/one-piece/sobres-one-piece/one-piece-the-worlds-strongest-warriors-booster-box/": {
-    "titulo": "The World's Strongest Warriors Booster Box",
+    "titulo": "The World’s Strongest Warriors Booster Box",
     "disponible": true,
-    "precio": null,
+    "precio": "219,95 €",
     "carrito": null
    },
    "https://www.ingeniobcn.com/product/tcg/one-piece-heroines-edition-vol-2-booster-box/": {
@@ -4761,6 +4761,12 @@
    },
    "https://comicstores.es/producto/one-piece-caja-sorpresa-xxray-egghead-arc-series-part-2_614285": {
     "titulo": "ONE PIECE CAJA SORPRESA XXRAY: EGGHEAD ARC SERIES PART 2",
+    "disponible": true,
+    "precio": null,
+    "carrito": null
+   },
+   "https://comicstores.es/producto/one-piece-caja-sorpresa-freeny-s-hidden-dissectibles-marines-edition_614068": {
+    "titulo": "ONE PIECE CAJA SORPRESA FREENY'S HIDDEN DISSECTIBLES MARINES EDITION",
     "disponible": true,
     "precio": null,
     "carrito": null
@@ -7696,27 +7702,27 @@
   "geeklogia.shop": 0,
   "comicstores.es": 0,
   "hobbyshopwargames.es": 0,
-  "tcgfusion.com": 111,
+  "tcgfusion.com": 112,
   "homelands.es": 0,
   "vicoltcg.com": 0,
   "kurogami.com": 0,
   "lacuevaroja.com": 0,
-  "dungeonmarvels.com": 23,
+  "dungeonmarvels.com": 24,
   "masterofgames.es": 0,
   "dashu.es": 0,
-  "cartooncorp.net": 111,
+  "cartooncorp.net": 112,
   "minasdemoria.com": 0,
   "padis-store.com": 0,
   "latiendascum.com": 0,
   "quinto-elemento.es": 0,
-  "garhis.es": 111,
+  "garhis.es": 112,
   "miceliongames.com": 0,
   "frikinexo.com": 0,
-  "collectorage.com": 111,
+  "collectorage.com": 112,
   "topdeck.es": 0,
-  "frikibunker.es": 111,
-  "only-cards.com": 15,
-  "herofreaks.com": 111
+  "frikibunker.es": 112,
+  "only-cards.com": 16,
+  "herofreaks.com": 112
  },
  "repos": {
   "zialtcg.com": [
